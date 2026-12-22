@@ -90,7 +90,17 @@ missing required column, non-numeric value) with a message on stderr.
   your comps are actually comparable, arm's-length, or current — it only
   flags wide spreads and stale dates.
 - **No MLS integration.** You enter comps by hand.
-- Holding costs, closing costs, financing, and taxes are not modeled.
+- The base packet does not model holding costs, closing costs, financing, or taxes; the optional Astra review accepts operator-supplied transaction costs separately.
+
+## Astra 6.3 acquisition review
+
+The optional `astra_deal_review.py` layer takes this tool's `underwriting.json` plus an
+operator-entered buyer/cost/due-diligence JSON file. It calculates a cost-loaded investor
+purchase cap and an assignment-adjusted contract ceiling, checks configurable buyer criteria,
+and holds when critical evidence is missing.
+
+See [ASTRA_6_3_ACQUISITION_REVIEW.md](ASTRA_6_3_ACQUISITION_REVIEW.md) for the formula,
+input schema and safeguards. It does not verify comps, create offers or send outreach.
 
 ## License
 
