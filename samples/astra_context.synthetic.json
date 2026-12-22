@@ -1,0 +1,35 @@
+{
+  "_notice": "Synthetic illustration only. Not a real property, buyer or comps.",
+  "economics": {
+    "max_arv_ratio": 0.70,
+    "repair_contingency_pct": 0.15,
+    "closing_cost_pct": 0.03,
+    "holding_cost": 5000,
+    "financing_cost": 2500,
+    "other_costs": 1500,
+    "buyer_profit_reserve": 20000,
+    "assignment_fee_target": 5000
+  },
+  "buyer": {
+    "max_purchase_price": 250000,
+    "min_beds": 3,
+    "min_baths": 2,
+    "min_sqft": 1500,
+    "required_parking": true,
+    "max_commute_minutes": 60,
+    "allowed_states": ["FL"]
+  },
+  "property_facts": {
+    "parking_spaces": null,
+    "commute_minutes": null
+  },
+  "due_diligence": {
+    "comps_verified": false,
+    "owner_authority_confirmed": false,
+    "title_reviewed": false,
+    "occupancy_confirmed": false,
+    "repair_scope_inspected": false,
+    "buyer_funds_verified": false,
+    "assignment_legal_reviewed": false
+  }
+}
